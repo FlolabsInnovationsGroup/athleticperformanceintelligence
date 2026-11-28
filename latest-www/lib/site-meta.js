@@ -61,7 +61,6 @@ export function buildJsonLd(origin) {
         "@id": orgId,
         name: "FloLabs Innovations Group",
         url: "https://www.flolabsinnovations.com/",
-        logo: `${base}/icon-512.png`,
         email: "hello@flolabs.com",
         sameAs: [
           "https://www.youtube.com/@flolabsinnovation",
@@ -97,6 +96,9 @@ export function buildJsonLd(origin) {
         "@id": `${url}#service`,
         name: siteName,
         url,
+        // icon-512.png is the Athletic Performance Intelligence hand mark (same as
+        // logo.svg), not the FloLabs Innovations Group logo, so it belongs here.
+        logo: `${base}/icon-512.png`,
         description:
           "A hardware-agnostic system that integrates multi-source athlete data into actionable insights, powered by FloBrain.",
         serviceType: "Athletic performance data analysis",
