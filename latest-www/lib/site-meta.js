@@ -1,7 +1,7 @@
 export const siteMeta = {
   title: "Athletic Performance Intelligence | Hardware Agnostic",
   description:
-    "Turn athlete data into better performance decisions. Training, recovery, readiness and performance insights for athletes, coaches and teams, with or without wearables.",
+    "Turn athlete data into better performance decisions. Training, recovery and readiness insights for athletes, coaches and teams, with or without wearables.",
   siteName: "Athletic Performance Intelligence",
   imageAlt:
     "Athletic Performance Intelligence: turn athlete data into better performance decisions",
