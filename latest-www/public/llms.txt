@@ -1,0 +1,27 @@
+# Athletic Performance Intelligence
+
+> A hardware-agnostic system that integrates multi-source athlete data into actionable insights, powered by FloBrain. Built for athletes, coaches, performance teams and sports organizations. Works with or without wearables. By FloLabs Innovations Group.
+
+Athletic Performance Intelligence brings together information about an athlete's physical condition, mental readiness, context and performance to help teams understand training, recovery, readiness and performance over time. Reports are delivered through the FloBrain App in the MoodChanger Athletic Performance Intelligence athlete or coach dashboard.
+
+## Sections
+
+- [What It Is](https://www.athleticperformanceintelligence.com/#api): What Athletic Performance Intelligence is and the sports science, behavioral and AI (FloBrain) models behind it.
+- [How It Works](https://www.athleticperformanceintelligence.com/#how): Two data pathways, without wearables and with any wearables, brought together in FloBrain.
+- [No Wearable](https://www.athleticperformanceintelligence.com/#how-without): Structuring and analyzing existing training data, coaching workflows and athlete check-ins. No hardware required.
+- [With Wearable](https://www.athleticperformanceintelligence.com/#how-with): Analyzing and interpreting wearable data such as heart rate, HRV, sleep, recovery and physical load alongside behavioral and training data.
+- [System Design](https://www.athleticperformanceintelligence.com/#tier-3): Co-developing a tailored performance intelligence system around an organization's workflows, infrastructure and goals.
+- [System Comparison](https://www.athleticperformanceintelligence.com/#tiers): The three tiers as a progressive system, each a different level of performance insight and capability.
+- [Pricing](https://www.athleticperformanceintelligence.com/#pricing): Custom pricing based on organization size, service tier, data complexity and integration requirements.
+- [Technology](https://www.athleticperformanceintelligence.com/#technology): FloBrain, CAIPO and MoodChanger, the technology behind the platform.
+
+## Related
+
+- [FloBrain](https://www.flobrain.ai/): The intelligence engine that processes multidimensional human data. Powers Athletic Performance Intelligence.
+- [MoodChanger](https://www.moodchanger.ai/): A human performance and wellness platform. Athlete and coach dashboards are delivered through it.
+- [CAIPO](https://www.caipo.ai/): An AI-powered wearable companion for data collection and real-time feedback.
+- [FloLabs Innovations Group](https://www.flolabsinnovations.com/): Publisher.
+
+## Contact
+
+- Email: hello@flolabs.com
