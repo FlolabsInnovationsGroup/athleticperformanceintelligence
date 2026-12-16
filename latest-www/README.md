@@ -28,7 +28,7 @@ For production, self-host these three or precompile the page. The current setup 
 
 ## External services and links
 - **Contact form** (nav "Lets connect" and footer "Contact Us"): no backend. Submit opens the visitor's email app addressed to hello@flolabs.com (`contactSubmit` in the logic block). Replace with a form endpoint.
-- **Careers link** (footer): https://athletic-performance-internships.john566894.chatgpt.site/learning-opportunities/. A third-party ChatGPT-hosted page that may expire or be unpublished. Confirm the final address.
+- **Careers link** (footer): `/careers` (`careers/index.html`), a static page listing this venture's internships; each Apply button goes to https://www.flolabs.international/internships/<slug>.
 - **Outbound links** (new tab): flobrain.ai, caipo.ai, moodchanger.ai, and the FloLabs ecosystem and social links in the footer.
 
 ## Notes
