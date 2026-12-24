@@ -30,6 +30,7 @@ For production, self-host these three or precompile the page. The current setup 
 - **Contact form** (nav "Lets connect" and footer "Contact Us"): no backend. Submit opens the visitor's email app addressed to hello@flolabs.com (`contactSubmit` in the logic block). Replace with a form endpoint.
 - **Careers link** (footer): `/careers` (`careers/index.html`), a static page listing this venture's internships; each Apply button goes to https://www.flolabs.international/internships/<slug>.
 - **Privacy policy** (footer): `/privacy` (`privacy/index.html`), a static page. Change the effective date when the text changes.
+- **Consumer health data privacy policy** (footer): `/health-data-privacy` (`health-data-privacy/index.html`), a static page. Washington law (RCW 19.373.020) requires its own link on the home page, so keep it there. Update it together with `/privacy`.
 - **Outbound links** (new tab): flobrain.ai, caipo.ai, moodchanger.ai, and the FloLabs ecosystem and social links in the footer.
 
 ## Notes
