@@ -123,7 +123,7 @@ html[data-theme="dark"] .theme-btn .moon{display:none}
 <div class="wrap"><article class="policy">
 <h1 id="athletic-performance-intelligence-privacy-policy">Athletic Performance Intelligence Privacy Policy</h1>
 <p>This policy is effective when you join as an athlete and is valid indefinitely. You can still withdraw your consent or ask us to delete your data at any time, and we may update the policy (section 16). If you only visit our website, it applies from your first visit.</p>
-<p><strong>The short version:</strong> you, your coach and the apps you connect send us training and health data. We use it to show your results to you and your coach. An AI service helps explain them, and it gets a code instead of your name. We do not sell your data, and you can ask us to delete it at any time.</p>
+<p><strong>The short version:</strong> you, your coach and the apps you connect send us training and health data. We use it to show your results to you and your coach. If you say yes to it, an AI service helps explain them, and it gets a code instead of your name. We do not sell your data, and you can ask us to delete it at any time.</p>
 <p>This policy covers the Athletic Performance Intelligence app and our website, athleticperformanceintelligence.com. Both are run by <strong>FloLabs Innovations Group</strong> (“we”, “us”). For any privacy question, email <strong><a href="mailto:john@flolabsinnovations.com">john@flolabsinnovations.com</a></strong>.</p>
 <p><strong>The app is still in testing.</strong> Please use test accounts, not real athlete data, for now. The coach side of the test version does not yet have its access controls switched on, so someone who has the web address could see what is stored there. We will update this policy when that changes.</p>
 <h2 id="1-what-we-collect">1. What we collect</h2>
@@ -177,6 +177,30 @@ html[data-theme="dark"] .theme-btn .moon{display:none}
 <td>To pass your notes on, and help your coach plan your training</td>
 </tr>
 <tr class="odd">
+<td>Month and year of birth. If you answer that you are under 13, we keep only that fact, and take your birth month from the signed parent form</td>
+<td>To know which rules apply to you</td>
+</tr>
+<tr class="even">
+<td>Where you live, and if you train or get tested in Washington or Illinois</td>
+<td>To show you the right agreement</td>
+</tr>
+<tr class="odd">
+<td>Your agreement: the exact text and version, what you said yes or no to, the full name you typed if you signed, and the date and time</td>
+<td>To keep proof of what you agreed to</td>
+</tr>
+<tr class="even">
+<td>If you are under 18: who spoke with your parent or guardian and when, the name and relationship of the person who signed, the date, and their choices about the AI and the face scan</td>
+<td>To keep proof of their agreement</td>
+</tr>
+<tr class="odd">
+<td>Your choice of a PIN or a face scan, with the date and the consent text</td>
+<td>To keep proof of your choice</td>
+</tr>
+<tr class="even">
+<td>PIN, if you choose one</td>
+<td>To check that it is you when you open your athlete page</td>
+</tr>
+<tr class="odd">
 <td>Face template, only if you agree to the face scan</td>
 <td>To check that it is you when you open or close your athlete page</td>
 </tr>
@@ -201,7 +225,7 @@ html[data-theme="dark"] .theme-btn .moon{display:none}
 <tbody>
 <tr class="odd">
 <td>Activities (<code>ACTIVITY:READ</code>)</td>
-<td>Name, sport, date, start time and time zone, whether it was indoors, distance, duration, heart rate, power, training load and device name. When lift import is available, also the description and sets of strength and gym workouts</td>
+<td>Name, sport, date, start time and time zone, whether it was indoors, distance, duration, heart rate, power, training load and device name. Also the description and sets of strength and gym workouts</td>
 <td>To show your sessions, compare them with your earlier ones, look up the weather for outdoor sessions, and read the weights and reps you lifted</td>
 </tr>
 <tr class="even">
@@ -233,6 +257,7 @@ html[data-theme="dark"] .theme-btn .moon{display:none}
 </ul>
 <p>The app does not diagnose, treat or prevent any illness or injury, and it does not replace a doctor. It highlights changes, and people decide what to do about them.</p>
 <h2 id="4-your-coach-and-your-team">4. Your coach and your team</h2>
+<p>When you join, we ask you to agree to share your data with your coach. This is its own box, and it starts empty. The app exists to show your data to your coach, so it cannot open without this.</p>
 <p>Your coach, and others who use the coach side of the app for your team, can see your results, reports, uploaded files and what you enter. That includes medicines, conditions and menstrual cycle answers. If a question is marked optional, you can leave it blank. They cannot see your face template. We do not show your data to other athletes.</p>
 <ul>
 <li><strong>Permission:</strong> coaches must have an athlete’s permission before they add that athlete’s data. If the athlete is under 18, the steps in section 13 must be complete first.</li>
@@ -241,13 +266,14 @@ html[data-theme="dark"] .theme-btn .moon{display:none}
 <li><strong>Clinics and schools:</strong> do not use the app for patient or student records that are covered by special laws, unless we have signed a contract for it.</li>
 </ul>
 <h2 id="5-how-we-use-ai">5. How we use AI</h2>
-<p>We use Claude, made by the US company Anthropic, to explain results in plain language, answer coaches’ questions and draft training schedules that the coach can change. An AI report can be created automatically after new data is imported.</p>
+<p>We use Claude, made by the US company Anthropic, to explain results in plain language, answer coaches’ questions and draft training schedules that the coach can change. The AI is off until you say yes to it on your athlete page. This is a separate choice, and the rest of the app works the same if you say no. If you say yes, an AI report can be created automatically after new data is imported.</p>
 <ul>
 <li><strong>What is sent:</strong> your results, charts, and relevant background such as your sex, check-in answers, medicines or conditions you entered, and what your coach types about you. This can include your activity and wellness data from Intervals.icu. We do not send your videos or your face template.</li>
+<li><strong>Changing your mind:</strong> switch the AI off on your athlete page, under “Your privacy choices”. We then stop sending data about you. Reports written before that stay until your coach deletes them. If a coach types a number about you into a chat without your name, the app cannot tell that it is yours.</li>
 <li><strong>Your name:</strong> we replace athlete and team names with codes, and remove email addresses, before sending. A nickname, misspelling or another person’s name typed into a note could still be included.</li>
 <li><strong>Training:</strong> Anthropic’s commercial terms say it may not train its models on this data. We do not use your data to train AI models either.</li>
 <li><strong>How long Anthropic keeps it:</strong> its standard policy is to delete this data within 30 days, unless it must keep it longer for safety or legal reasons.</li>
-<li><strong>Data we keep out:</strong> sleep and workout data that comes directly from Withings or Oura is not used in AI reports.</li>
+<li><strong>Data we keep out:</strong> sleep and workout data that comes directly from Withings or Oura is not used in any AI feature.</li>
 <li><strong>Planned change:</strong> we plan to move this work from Claude to FloBrain, FloLabs’ own AI system. FloBrain does not analyze your data today. We will update this policy before that changes, and ask for your consent again where the law requires it.</li>
 </ul>
 <p>The AI does not decide who trains, plays or is selected. It can make mistakes. Your coach should check AI explanations before acting on them.</p>
@@ -271,7 +297,7 @@ html[data-theme="dark"] .theme-btn .moon{display:none}
 <tr class="even">
 <td>Anthropic</td>
 <td>AI explanations</td>
-<td>The data described in section 5</td>
+<td>The data described in section 5, only if you said yes to the AI</td>
 <td>United States</td>
 </tr>
 <tr class="odd">
@@ -303,15 +329,18 @@ html[data-theme="dark"] .theme-btn .moon{display:none}
 <li>Use your data to train AI models.</li>
 <li>Look up the weather with your GPS location. We use the training city instead.</li>
 </ul>
-<h2 id="8-face-scan">8. Face scan</h2>
-<p>We use facial recognition for one purpose: to verify that it is you when you open or close your athlete page. When you join and set up your page, we ask for your consent to it. This is a separate choice, and accepting this policy does not count as consent to the face scan.</p>
+<h2 id="8-face-scan-or-pin">8. Face scan or PIN</h2>
+<p>When you join, you choose how to show that it is you: a face scan or a 6-digit PIN. Both open the same page and give you the same app.</p>
+<p>We use facial recognition for one purpose: to verify that it is you when you open or close your athlete page. It has its own consent box, which starts empty. This is a separate choice, and accepting this policy does not count as consent to the face scan.</p>
 <ul>
 <li><strong>What it is:</strong> your browser turns the camera picture into a set of numbers called a face template. The picture itself is not sent to us or saved.</li>
 <li><strong>What it is for:</strong> only verifying you. We do not use it to learn anything else about you, sell it, show it to your coach or send it to the AI. It is stored encrypted.</li>
-<li><strong>How long we keep it:</strong> until you delete it on your page, your coach resets it, or your athlete record is deleted.</li>
+<li><strong>How long we keep it:</strong> until the first of these happens. You delete it or change to a PIN, you take back your agreement, your coach resets it, your athlete record is deleted, or 12 months pass without you using the face scan.</li>
+<li><strong>PIN:</strong> we keep it as a scrambled, encrypted value that nobody can read back. Your coach can reset it, but cannot see it.</li>
+<li><strong>Under 18:</strong> the face scan is offered only if a parent or guardian said yes to it on the signed form. Otherwise you use a PIN.</li>
 <li><strong>Your link:</strong> keep the link to your athlete page private.</li>
 </ul>
-<p><strong>If you do not want a face scan:</strong> you can say no, or change your mind later, and still take part. Email <strong><a href="mailto:john@flolabsinnovations.com">john@flolabsinnovations.com</a></strong> to ask for a different form of verification, and we will arrange one with you.</p>
+<p><strong>If you do not want a face scan:</strong> choose the PIN, or change to it later on your page. If you want another form of verification, email <strong><a href="mailto:john@flolabsinnovations.com">john@flolabsinnovations.com</a></strong>, and we will arrange one with you.</p>
 <h2 id="9-how-long-we-keep-data">9. How long we keep data</h2>
 <div class="tbl"><table>
 <thead>
@@ -338,12 +367,20 @@ html[data-theme="dark"] .theme-btn .moon{display:none}
 <td>Until you disconnect</td>
 </tr>
 <tr class="odd">
-<td>Face scan session</td>
+<td>Face scan or PIN session</td>
 <td>12 hours</td>
 </tr>
 <tr class="even">
 <td>Face template</td>
-<td>Until it is deleted, as described in section 8</td>
+<td>Until it is deleted, as described in section 8, and no longer than 12 months without use</td>
+</tr>
+<tr class="odd">
+<td>PIN</td>
+<td>Until you delete it, your coach resets it, or your athlete record is deleted</td>
+</tr>
+<tr class="even">
+<td>Your birth month, where you live, and the records of your agreement and choices</td>
+<td>Until your athlete record is deleted</td>
 </tr>
 <tr class="odd">
 <td>Watch or ring app export you upload on your athlete page</td>
@@ -354,14 +391,15 @@ html[data-theme="dark"] .theme-btn .moon{display:none}
 <h2 id="10-disconnecting-and-deleting">10. Disconnecting and deleting</h2>
 <ul>
 <li><strong>Disconnect an app</strong> on your athlete page, or in that app’s own settings. New data stops. If you disconnect on your athlete page, we also delete our access key. Data we already received stays until you ask us or your coach to remove it.</li>
-<li><strong>Delete your face template</strong> on your athlete page.</li>
-<li><strong>Delete everything</strong> by asking your coach or emailing us. Your results, files, reports, face template and app connections are deleted together. A small technical log can remain. It may include an internal ID, an upload’s file name or an IP address, and you can ask us to remove it.</li>
+<li><strong>Take back your agreement</strong> on your athlete page. Your page closes, we stop collecting and sharing new data, nothing goes to the AI, and your face template is deleted. Data your coach already has stays until your coach deletes it or you ask us to.</li>
+<li><strong>Delete your face template or PIN</strong> on your athlete page.</li>
+<li><strong>Delete everything</strong> by asking your coach or emailing us. Your results, files, reports, face template, PIN, agreement records and app connections are deleted together. A small technical log can remain. It may include an internal ID, an upload’s file name or an IP address, and you can ask us to remove it.</li>
 </ul>
 <p>Deleting your data here does not delete it from the apps you connected.</p>
 <h2 id="11-security">11. Security</h2>
 <ul>
 <li>Traffic between your browser and the app uses HTTPS.</li>
-<li>App access keys and face templates are encrypted with AES-256-GCM.</li>
+<li>App access keys, face templates and PINs are encrypted with AES-256-GCM.</li>
 <li>The app limits repeated requests.</li>
 </ul>
 <p>The app is still in testing, and the limits described at the top of this policy apply. No system is completely secure. Please keep your own copy of important files.</p>
@@ -371,26 +409,29 @@ html[data-theme="dark"] .theme-btn .moon{display:none}
 <li><strong>Access:</strong> ask for a copy of your data.</li>
 <li><strong>Correction:</strong> ask us to fix data that is wrong.</li>
 <li><strong>Deletion:</strong> ask us to delete your data.</li>
-<li><strong>Consent:</strong> withdraw it at any time, or ask us to stop using your data for AI.</li>
+<li><strong>Consent:</strong> take back your agreement or switch off the AI on your athlete page, or email us, at any time.</li>
 <li><strong>Complaint:</strong> contact your local privacy regulator.</li>
 </ul>
 <p>Email <strong><a href="mailto:john@flolabsinnovations.com">john@flolabsinnovations.com</a></strong> to make a request. We may need to confirm who you are, and we will reply within 30 days. If we say no, we will explain why and how to appeal. We will not treat you unfairly for making a request.</p>
-<p>If you live in Washington State, or your health data is collected there, your coach will see the health data you add to the app, except your face template. Our <a href="/health-data-privacy">Consumer Health Data Privacy Policy</a> also applies.</p>
+<p><strong>Washington:</strong> if you live in Washington State, or you tell us that you train or get tested there, you read and sign a separate agreement before the app opens. It has two boxes, one for collecting your health data and one for sharing it with your coach. The app cannot work without both. Your coach will see the health data you add to the app, except your face template. Our <a href="/health-data-privacy">Consumer Health Data Privacy Policy</a> also applies.</p>
 <p><strong>Europe and the United Kingdom:</strong> athletes in the European Economic Area and the United Kingdom can join. If you are there:</p>
 <ul>
 <li><strong>Who is responsible:</strong> FloLabs Innovations Group decides how and why your data is used.</li>
 <li><strong>Legal basis:</strong> we rely on your explicit consent to use your health data and face template. We rely on our legitimate interest in keeping the app secure to process technical data.</li>
 <li><strong>Your choice:</strong> you do not have to give us health data, but features that need it will not work without it. You can withdraw your consent at any time. That does not change what we did with your data before.</li>
-<li><strong>Your data is sent to an AI service:</strong> we send your results and related health answers to Anthropic in the United States. Its AI explains your results and drafts training schedules, as section 5 describes. You can ask us to stop at any time.</li>
+<li><strong>Your data can be sent to an AI service:</strong> we send your results and related health answers to Anthropic in the United States. We do this only if you say yes to the AI when you join. Its AI explains your results and drafts training schedules, as section 5 describes. You can switch it off at any time on your athlete page.</li>
 <li><strong>Where your data goes:</strong> it is stored in Singapore, and some of it is processed in the United States. Privacy laws there may protect you less than the laws where you live.</li>
 <li><strong>More rights:</strong> you can ask for your data in a format you can reuse, ask us to limit how we use it, or object to a use. You can also complain to the privacy regulator where you live. In the United Kingdom, that is the Information Commissioner’s Office.</li>
 </ul>
 <p><strong>California:</strong> the app’s explanations of blood tests and other results are not medical advice, and they do not replace health care. Talk to a doctor about your results. We do not sell your personal information or share it for advertising. We do not track you over time or across other websites.</p>
-<p><strong>Illinois:</strong> we create a face template only if you agree to it first. We do not sell, lease, trade or make money from it. It is stored encrypted, only by the company that hosts our app. If you want to change how you verify, email the team at <strong><a href="mailto:john@flolabsinnovations.com">john@flolabsinnovations.com</a></strong>.</p>
+<p><strong>Illinois:</strong> if you live in Illinois, or you tell us that you train or get tested there, you read and sign a separate agreement about the face scan before the app opens. You can choose the PIN instead and get the same app. We create a face template only if you agree to it first. We delete it as section 8 describes. We do not sell, lease, trade or make money from it. It is stored encrypted, only by the company that hosts our app. You can change to the PIN on your page. If you want another way to verify, email the team at <strong><a href="mailto:john@flolabsinnovations.com">john@flolabsinnovations.com</a></strong>.</p>
 <h2 id="13-age-limit">13. Age limit</h2>
+<p>The app asks every athlete for their month and year of birth before their page opens. If you joined before we added this question, you are asked the next time you open your page.</p>
 <p>The app is for people aged <strong>18</strong> and over. Someone under 18 can take part only if we speak directly with a parent or legal guardian, they sign a written agreement, and we accept the athlete. We decide case by case, so there is no fixed minimum age.</p>
 <ul>
 <li><strong>How a parent agrees:</strong> on a signed form, not in the app. The conversation, the signed form and our decision must all come before anyone adds the athlete’s data. AI and the face scan are separate choices on the form. Email us to start.</li>
+<li><strong>Until then:</strong> once an athlete answers that they are under 18, their page stays closed and no new data can be added until the agreement is recorded.</li>
+<li><strong>Washington and Illinois:</strong> the parent or guardian also signs an extra page for that state.</li>
 <li><strong>What a parent can do:</strong> ask to see, correct or delete their child’s data, or withdraw their agreement at any time.</li>
 <li><strong>Under 13:</strong> US children’s privacy law (COPPA) adds more steps. We do not accept data about a child under 13 until those steps are complete.</li>
 <li><strong>What the form records:</strong> the names of the athlete and the parent or guardian, their relationship, the parent’s contact details, choices and signature, and when we spoke with them. We keep it as proof of the agreement.</li>
@@ -417,7 +458,7 @@ html[data-theme="dark"] .theme-btn .moon{display:none}
 <tbody>
 <tr class="odd">
 <td>App</td>
-<td>A cookie after a face scan</td>
+<td>A cookie after a face scan or PIN</td>
 <td>Keeps your athlete page open</td>
 </tr>
 <tr class="even">
@@ -443,7 +484,7 @@ html[data-theme="dark"] .theme-btn .moon{display:none}
 <p><strong>FloLabs Innovations Group</strong><br />
 <strong>115 Wild Basin Rd, Suite 307, Austin, TX 78746</strong><br />
 <strong><a href="mailto:john@flolabsinnovations.com">john@flolabsinnovations.com</a></strong></p>
-<p>This version is effective December 25, 2026.</p>
+<p>This version is effective [DATE THE NEW SIGN-UP GOES LIVE].</p>
 </article></div>
 </main>
 
